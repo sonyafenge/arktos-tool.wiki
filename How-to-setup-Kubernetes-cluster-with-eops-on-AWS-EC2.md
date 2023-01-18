@@ -74,7 +74,7 @@ Suggestions:
 Finally configure your cluster with: kops update cluster --name karmadahost.fwtest1.com --yes --admin
 ```
 
-## 6. check status and update config
+## 6. check status and update config to generate cluster
 ```
 kops get cluster
 kops edit cluster [karmadahost.fwtest1.com](http://karmadahost.fwtest1.com/)                          ########update cluster if anything
@@ -85,6 +85,6 @@ Sonya-uswest1 can be replaced by your own aws ssh key pairs name. After add this
 ```
 kops edit ig --name=karmadahost.fwtest1.com nodes-us-west-1b			################update node if anything
 kops edit ig --name=karmadahost.fwtest1.com master-us-west-1b 			##########update master if anything
-kops update cluster --name karmadahost.fwtest1.com --yes --admin
+kops update cluster --name karmadahost.fwtest1.com --yes --admin                ########## generate ec2 and create cluster
 kops validate cluster --wait 10m 						#########if validate successfully, cluster is ready
 ```
