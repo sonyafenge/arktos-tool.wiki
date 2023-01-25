@@ -43,6 +43,12 @@ bash https://github.com/sonyafenge/arktos-tool/blob/master/k8s/install-onubuntu.
 ```
 sudo kubeadm init --config https://github.com/sonyafenge/arktos-tool/blob/master/k8s/kubeadm-init-template.yaml
 ```
+**If cross region, external ip is necessary in kubeconifg, using the command below:**
+```````````````
+ IP_ADDRESS=$(dig +short myip.opendns.com @resolver1.opendns.com)
+echo $IP_ADDRESS
+sudo kubeadm init --control-plane-endpoint=$IP_ADDRESS --pod-network-cidr=10.244.0.0/16
+````````````````
 
 ### 3. Run kubeconfig related setup per kubeadm init instruction
 ```
