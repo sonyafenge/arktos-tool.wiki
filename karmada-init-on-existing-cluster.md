@@ -9,7 +9,7 @@ kubectl karmada version: version.Info{GitVersion:"v1.4.1", GitCommit:"4c56b19a6b
 ## 1. kamada init on karmada host
 _**Karmada init Tips**_ :  ensure master nodes for Karmada host can be scheduled, remove taint 
 ```
-kubectl taint nodes --all [node-role.kubernetes.io/control-plane-](http://node-role.kubernetes.io/control-plane-)
+kubectl taint nodes --all node-role.kubernetes.io/control-plane-
 ```
 
 ```
